@@ -1,0 +1,28 @@
+
+
+# Quant Trading Lab
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.ruff_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Large datasets
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+
+# Historical research archives
+/research/reference/*
+!/research/reference/.gitkeep
+
+# Generated artifacts
+/results/artifacts/*
+!/results/artifacts/.gitkeep

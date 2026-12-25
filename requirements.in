@@ -1,0 +1,13 @@
+numpy
+pandas
+polars
+pyarrow
+duckdb
+scipy
+statsmodels
+scikit-learn
+matplotlib
+plotly
+pytest
+ruff
+ipykernel
